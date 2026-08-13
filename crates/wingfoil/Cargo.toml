@@ -752,6 +752,10 @@ name = "odds_evens"
 path = "examples/core/odds_evens/main.rs"
 
 [[example]]
+name = "odds_evens_fluent"
+path = "examples/core/odds_evens_fluent/main.rs"
+
+[[example]]
 name = "dual_mode"
 path = "examples/core/dual_mode/main.rs"
 
